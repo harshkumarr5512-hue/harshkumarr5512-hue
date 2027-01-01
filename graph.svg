@@ -1,9 +1,9 @@
 
 <svg
     xmlns="http://www.w3.org/2000/svg"
-    width="965"
+    width="981"
     height="255"
-    viewBox="0 0 965 255"
+    viewBox="0 0 981 255"
 >
 
 <style>
@@ -50,7 +50,7 @@
     class="border"
     x="2"
     y="2"
-    width="961"
+    width="977"
     height="251"
     rx="12"
 />
@@ -8181,6 +8181,28 @@ $ cat contributions.log
                     to="1"
                     dur="0.25s"
                     begin="1.35s"
+                    fill="freeze"
+                />
+
+            </rect>
+            
+            <rect
+                x="925"
+                y="155"
+                width="12"
+                height="12"
+                rx="3"
+                fill="#161b22"
+                opacity="0">
+
+                <title>2027-01-01: 0 contributions</title>
+
+                <animate
+                    attributeName="opacity"
+                    from="0"
+                    to="1"
+                    dur="0.25s"
+                    begin="1.38s"
                     fill="freeze"
                 />
 
